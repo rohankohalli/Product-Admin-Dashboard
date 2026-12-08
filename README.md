@@ -6,7 +6,7 @@ Designed with a clean, tactile light theme, micro-interactions, responsive deskt
 ---
 
 ## Live Demo & Repository
-- **Live Deployment:** [Deployed on Vercel / Netlify](https://your-deployment-link.vercel.app) *(Replace with your live URL)*
+- **Live Deployment:** [Deployed on Vercel / Netlify](https://product-admin-dashboard-amber.vercel.app/)
 - **GitHub Repository:** [Product-Admin-Dashboard](https://github.com/rohankohalli/Product-Admin-Dashboard)
 
 ---
